@@ -50,12 +50,12 @@ window.WEDDING_CONFIG = {
     "Janab Alauddin Chauhan",
     "Janab Jamaldin Chauhan",
     "Haji Imamuddin Chauhan (Sikar / Malkapur)",
-    "मो हारून मो सुबराती चौहान",
-    "मो हसन हाजी मो बफ़ाती चौहान",
-    "मो फारूक मो नबी चौहान",
-    "मो आरिफ मो अलाउदीन चौहान",
-    "मो जावेद मो जमालोदीन चौहान",
-    "मो मोहसिन हाजी मो इमामुद्दीन चौहान"
+    "Mohd. Haroon Mohd. Subrati Chauhan",
+    "Mohd. Hasan Haji Mohd. Bafati Chauhan",
+    "Mohd. Farooq Mohd. Nabi Chauhan",
+    "Mohd. Arif Mohd. Alauddin Chauhan",
+    "Mohd. Javed Mohd. Jamaldin Chauhan",
+    "Mohd. Mohsin Haji Mohd. Imamuddin Chauhan"
   ],
 
   // Wedding Events (Events Carousel)
@@ -171,7 +171,7 @@ window.WEDDING_CONFIG = {
   kidsNotes: {
     chacha: {
       title: "Mere Chacha Ki Shaadi Mein Zaroor Aana",
-      kids: "Mohammad Hamdan, Abdulrehman, Mahin, Ibrahim, Anabiya, Zara, Babar, Orahan, Myra"
+      kids: "Abdulrehman, Mahin, Ibrahim, Anabiya, Zara, Babar, Orahan, Myra, Mohammad Hamdan"
     },
     mama: {
       title: "Mere Mama Ki Shaadi Mein Zaroor Aana",
