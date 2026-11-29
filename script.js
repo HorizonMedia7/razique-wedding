@@ -1,6 +1,6 @@
 /**
  * Royal Islamic Wedding Website Interactivity
- * Abdul Razique Chauhan & Alisha Naz Wedding Celebration
+ * Abdul Razique Chauhan & Alisha Naaz Wedding Celebration
  */
 
 (function () {
@@ -36,10 +36,38 @@
       this.audioEl = document.getElementById('weddingAudio');
       this.ctx = null;
       this.isPlaying = false;
+      this.wasPlayingBeforeHidden = false;
       this.timer = null;
       this.masterGain = null;
       this.useHtmlAudio = !!this.audioEl;
       this.initBtn();
+      this.initVisibilityListener();
+    }
+
+    initVisibilityListener() {
+      // Pause music when browser app is minimized or tab is switched
+      document.addEventListener('visibilitychange', () => {
+        if (document.hidden) {
+          if (this.isPlaying) {
+            this.wasPlayingBeforeHidden = true;
+            this.pause();
+          }
+        } else {
+          // Resume music when user restores/unminimizes browser window
+          if (this.wasPlayingBeforeHidden) {
+            this.wasPlayingBeforeHidden = false;
+            this.play();
+          }
+        }
+      });
+
+      // Handle page hide / app minimize on mobile devices
+      window.addEventListener('pagehide', () => {
+        if (this.isPlaying) {
+          this.wasPlayingBeforeHidden = true;
+          this.pause();
+        }
+      });
     }
 
     init() {
@@ -56,6 +84,7 @@
       const btn = document.getElementById('music');
       if (!btn) return;
       btn.addEventListener('click', () => {
+        this.wasPlayingBeforeHidden = false;
         if (this.isPlaying) {
           this.pause();
         } else {

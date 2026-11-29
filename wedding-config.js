@@ -1,6 +1,6 @@
 /**
  * Wedding Website Configuration
- * Abdul Razique Chauhan & Alisha Naz Wedding Celebration
+ * Abdul Razique Chauhan & Alisha Naaz Wedding Celebration
  * 17 Rajab 1448 Hijri · 27 & 29 December 2026
  */
 window.WEDDING_CONFIG = {
@@ -15,7 +15,7 @@ window.WEDDING_CONFIG = {
     residence: "Fatima Nagar, Malkapur (Dist. Buldhana)"
   },
   bride: {
-    name: "Alisha Naz",
+    name: "Alisha Naaz",
     hindiName: "अलीशा नाज़",
     title: "Bride",
     parents: "Ashfaq Ji Banthiya",

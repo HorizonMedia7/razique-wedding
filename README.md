@@ -1,4 +1,4 @@
-# 💍 Abdul Razique Chauhan & Alisha Naz — Royal Islamic Wedding Website
+# 💍 Abdul Razique Chauhan & Alisha Naaz — Royal Islamic Wedding Website
 
 An ultra-luxurious, interactive 3D wedding invitation and celebration website recreated with authentic royal Islamic aesthetics, inspired by the high-end Claude artifact design.
 
@@ -23,7 +23,7 @@ An ultra-luxurious, interactive 3D wedding invitation and celebration website re
 
 4. **Royal Hero Page with Character Typewriter Reveal**:
    - Holy Quranic *Bismillahir Rahmanir Raheem* calligraphy.
-   - Character-by-character typewriter reveal for **Abdul Razique Chauhan** & **Alisha Naz**.
+   - Character-by-character typewriter reveal for **Abdul Razique Chauhan** & **Alisha Naaz**.
    - Bold, compact family lineage (Son of Mohd. Bilal Chauhan, Granddaughter of Marhoom Ismail Ji Banthiya, etc.).
    - Palace architecture background (`photos/p3.jpg`).
 
