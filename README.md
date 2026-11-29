@@ -24,7 +24,7 @@ An ultra-luxurious, interactive 3D wedding invitation and celebration website re
 4. **Royal Hero Page with Character Typewriter Reveal**:
    - Holy Quranic *Bismillahir Rahmanir Raheem* calligraphy.
    - Character-by-character typewriter reveal for **Abdul Razique Chauhan** & **Alisha Naz**.
-   - Bold, compact family lineage (Son of Mohd. Bilal Chauhan, Granddaughter of Marhoom Ismail Ji Banthia, etc.).
+   - Bold, compact family lineage (Son of Mohd. Bilal Chauhan, Granddaughter of Marhoom Ismail Ji Banthiya, etc.).
    - Palace architecture background (`photos/p3.jpg`).
 
 5. **Silk Tassel Drag-to-Reveal Scroll & Live Countdown**:

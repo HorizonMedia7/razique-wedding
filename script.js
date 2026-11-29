@@ -811,7 +811,7 @@
    * ========================================================================= */
   const storyCards = document.querySelectorAll('.story-card');
   const storyDots = document.querySelectorAll('#story-dots i');
-  let currentStory = 0;
+  let currentStory = 2; // Start with Destined by Grace (Card 2) centered in the middle
   let storyAutoTimer = null;
   let isStoryInView = false;
 
@@ -864,7 +864,7 @@
   }
 
   if (storyCards.length > 0) {
-    setStoryActive(0);
+    setStoryActive(2);
 
     storyDots.forEach((dot, i) => {
       dot.addEventListener('click', () => {

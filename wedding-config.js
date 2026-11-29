@@ -18,9 +18,9 @@ window.WEDDING_CONFIG = {
     name: "Alisha Naz",
     hindiName: "अलीशा नाज़",
     title: "Bride",
-    parents: "Ashfaq Ji Banthia",
-    grandparents: "Marhoom Ismail Ji Banthia",
-    greatGrandparents: "Marhoom Saheba Ji Banthia (Raipuriya)",
+    parents: "Ashfaq Ji Banthiya",
+    grandparents: "Marhoom Ismail Ji Banthiya",
+    greatGrandparents: "Marhoom Saheba Ji Banthiya (Raipuriya)",
     residence: "Timarni (Dist. Harda, M.P.)"
   },
 
@@ -49,7 +49,13 @@ window.WEDDING_CONFIG = {
   patrons: [
     "Janab Alauddin Chauhan",
     "Janab Jamaldin Chauhan",
-    "Haji Imamuddin Chauhan (Sikar / Malkapur)"
+    "Haji Imamuddin Chauhan (Sikar / Malkapur)",
+    "मो हारून मो सुबराती चौहान",
+    "मो हसन हाजी मो बफ़ाती चौहान",
+    "मो फारूक मो नबी चौहान",
+    "मो आरिफ मो अलाउदीन चौहान",
+    "मो जावेद मो जमालोदीन चौहान",
+    "मो मोहसिन हाजी मो इमामुद्दीन चौहान"
   ],
 
   // Wedding Events (Events Carousel)
@@ -83,13 +89,8 @@ window.WEDDING_CONFIG = {
     }
   ],
 
-  // Dastaan-e-Ishq (Sacred Union Gallery)
+  // Dastaan-e-Ishq (Sacred Union Gallery) - Middle: Destined by Grace
   storyMoments: [
-    {
-      title: "Destined by Grace",
-      verse: "“And We created you in pairs”",
-      image: "photos/story_1.jpg"
-    },
     {
       title: "Mubarak Nikah",
       verse: "The Sacred Vow • Qubool Hai",
@@ -99,6 +100,11 @@ window.WEDDING_CONFIG = {
       title: "Royal Elegance",
       verse: "Stepping into a blessed tomorrow",
       image: "photos/story_3.jpg"
+    },
+    {
+      title: "Destined by Grace",
+      verse: "“And We created you in pairs”",
+      image: "photos/story_1.jpg"
     },
     {
       title: "Bound by Devotion",
@@ -165,7 +171,7 @@ window.WEDDING_CONFIG = {
   kidsNotes: {
     chacha: {
       title: "Mere Chacha Ki Shaadi Mein Zaroor Aana",
-      kids: "Abdulrehman, Mahin, Ibrahim, Anabiya, Zara, Babar, Orahan, Myra"
+      kids: "Mohammad Hamdan, Abdulrehman, Mahin, Ibrahim, Anabiya, Zara, Babar, Orahan, Myra"
     },
     mama: {
       title: "Mere Mama Ki Shaadi Mein Zaroor Aana",
